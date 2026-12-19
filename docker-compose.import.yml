@@ -1,0 +1,12 @@
+# Montage TEMPORAIRE, en lecture seule, des données de home-hub et de freebox-audit,
+# utilisé uniquement par import.bat. Relancer start.bat après l'import retire ces montages.
+services:
+  home-guardian:
+    volumes:
+      - ../home-hub/data:/import/home-hub:ro
+      - freebox-audit-data:/import/freebox-audit:ro
+
+volumes:
+  freebox-audit-data:
+    external: true
+    name: freebox-audit_freebox-audit-data

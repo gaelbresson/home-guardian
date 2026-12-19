@@ -1,0 +1,5 @@
+# Variante de docker-compose.import.yml quand freebox-audit n'est pas installé : home-hub seul.
+services:
+  home-guardian:
+    volumes:
+      - ../home-hub/data:/import/home-hub:ro

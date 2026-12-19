@@ -1,0 +1,14 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+httpx>=0.27,<1
+websockets>=13,<16
+cryptography>=43
+qrcode>=8
+tinytuya==1.21.*
+tuya-device-sharing-sdk==0.2.*
+aioesphomeapi>=36
+renault-api==0.6.*
+reportlab>=4.2,<5
+# Dépendances indirectes : versions minimales corrigeant des vulnérabilités élevées
+urllib3>=2.8.0
+msgpack>=1.2.3

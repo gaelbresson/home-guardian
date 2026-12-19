@@ -1,0 +1,25 @@
+services:
+  home-guardian:
+    build: .
+    image: home-guardian:latest
+    container_name: home-guardian
+    restart: unless-stopped
+    # Aucun "ports:" : l'application n'est joignable qu'au travers du frontal (reverse proxy)
+    # (https://example.com/home-guardian/ → home-guardian:8000), qui rejoint
+    # le réseau home-guardian_default. Rien ne permet donc de contourner l'authentification.
+    # Pour un essai local sans le frontal, décommenter :
+    # ports:
+    #   - "127.0.0.1:8800:8000"
+    env_file: .env
+    environment:
+      TZ: Europe/Paris
+    volumes:
+      - ./data:/data              # base SQLite (secrets chiffrés), à sauvegarder avec le fichier .env
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }

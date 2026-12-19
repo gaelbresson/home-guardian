@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "home-guardian",
+  "short_name": "home-guardian",
+  "description": "Le gardien de votre maison connectée",
+  "lang": "fr",
+  "start_url": "./#/home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f141a",
+  "theme_color": "#0f141a",
+  "icons": [
+    {"src": "static/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "static/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "static/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "static/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Maison", "url": "./#/maison", "icons": [{"src": "static/icons/maskable-192.png", "sizes": "192x192"}]},
+    {"name": "Réseau", "url": "./#/network", "icons": [{"src": "static/icons/maskable-192.png", "sizes": "192x192"}]},
+    {"name": "Assistant", "url": "./#/assistant", "icons": [{"src": "static/icons/maskable-192.png", "sizes": "192x192"}]}
+  ]
+}
